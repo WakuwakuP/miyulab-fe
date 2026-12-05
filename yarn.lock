@@ -2995,47 +2995,47 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/addon-docs@npm:^10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/addon-docs@npm:10.6.9"
+"@storybook/addon-docs@npm:^10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/addon-docs@npm:10.6.10"
   dependencies:
     "@mdx-js/react": "npm:^3.0.0"
     "@storybook/icons": "npm:^2.0.2"
-    "@storybook/react-dom-shim": "npm:10.6.9"
+    "@storybook/react-dom-shim": "npm:10.6.10"
     react: "npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
     react-dom: "npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
     ts-dedent: "npm:^2.0.0"
     unplugin: "npm:^2.3.5"
   peerDependencies:
     "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.9
+    storybook: ^10.6.10
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/697da0afcdb80dac5e9bceb936cf274d21b546e5e9dbabb75ac5b531ce7ddc1c4e3214a2d6e3f6eb64a4f98aac54dd59f519365e493f6614457c0cee5b3d4549
+  checksum: 10c0/9a7c1910812bcf8b1c77fc093d10bef944656ca0e035e3066a49c753d759c5931ce233a14cbe14ab7cf83806fe06355c3188bfff7f59cf23b7d18587423a4e12
   languageName: node
   linkType: hard
 
-"@storybook/addon-themes@npm:^10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/addon-themes@npm:10.6.9"
+"@storybook/addon-themes@npm:^10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/addon-themes@npm:10.6.10"
   dependencies:
     ts-dedent: "npm:^2.0.0"
   peerDependencies:
-    storybook: ^10.6.9
-  checksum: 10c0/6734c16d374b00dda5ae9349bf4ff9b1579e8f8677564306e55405e326620d651668b99f5ee5a35314cdd630ba863f76dea57500c28411c16fda382e0f20a86b
+    storybook: ^10.6.10
+  checksum: 10c0/4ecf9e5508b1c1978b33b17e8525bd03800ee192ba817f4b9128c31be820ace23c887ec5b84b0c891341b00d6fb2b7ab28728bbe00b9c33268a696e4233169ca
   languageName: node
   linkType: hard
 
-"@storybook/builder-vite@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/builder-vite@npm:10.6.9"
+"@storybook/builder-vite@npm:10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/builder-vite@npm:10.6.10"
   dependencies:
     ts-dedent: "npm:^2.0.0"
   peerDependencies:
-    storybook: ^10.6.9
+    storybook: ^10.6.10
     vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-  checksum: 10c0/50139838c18aade06e985340d130b2b1ee84d688e4130b053b35666cb33c80a22020dcc48f79d83f2db1f9156b2b885e925f941e8a27d8275aabeb3b6a3480a5
+  checksum: 10c0/b7970008709ce554901264e659d41d5822298f1363aff1e88ec3f97a8155c1c378654628a10b7f6f136ec3f78babcbc6149f88db5b98d59a162c1d3deb901fec
   languageName: node
   linkType: hard
 
@@ -3055,22 +3055,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/nextjs-vite@npm:^10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/nextjs-vite@npm:10.6.9"
+"@storybook/nextjs-vite@npm:^10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/nextjs-vite@npm:10.6.10"
   dependencies:
-    "@storybook/builder-vite": "npm:10.6.9"
-    "@storybook/react": "npm:10.6.9"
-    "@storybook/react-vite": "npm:10.6.9"
+    "@storybook/builder-vite": "npm:10.6.10"
+    "@storybook/react": "npm:10.6.10"
+    "@storybook/react-vite": "npm:10.6.10"
     styled-jsx: "npm:5.1.6"
-    vite-plugin-storybook-nextjs: "npm:10.6.9"
+    vite-plugin-storybook-nextjs: "npm:10.6.10"
   peerDependencies:
     "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     "@types/react-dom": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     next: ^14.1.0 || ^15.0.0 || ^16.0.0
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.9
+    storybook: ^10.6.10
     vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
   peerDependenciesMeta:
     "@types/react":
@@ -3079,36 +3079,36 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10c0/ad82adca748724c6ab0542ca68c165f1764a262227d9c4c2d745894c1b2775895734aefeac1dcf7bbb54eafcad2e45fb278ce0bafa4ba65a77403b3b63a3141a
+  checksum: 10c0/98f1e91c0d7c058fd2fc6707291ee9555c452dc199c87f082ccc5859b0913ff69f5913b35bc36707141ed10efb43ddb03002885b5edefcddbf603159c718da5e
   languageName: node
   linkType: hard
 
-"@storybook/react-dom-shim@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/react-dom-shim@npm:10.6.9"
+"@storybook/react-dom-shim@npm:10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/react-dom-shim@npm:10.6.10"
   peerDependencies:
     "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     "@types/react-dom": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.9
+    storybook: ^10.6.10
   peerDependenciesMeta:
     "@types/react":
       optional: true
     "@types/react-dom":
       optional: true
-  checksum: 10c0/dcce4918a5286e6b9721ee8627bab74696f13f8bc32d99a745fa69547d4bd91afa4f4e9703d1a70908c51831532d718c679314700e5af174a8324526d26d8380
+  checksum: 10c0/c9d0348435c8db2768864bfead4b1f96215ca8fc6d3e0f22d29ac0af32ee60f6be8f3a0a379d63494525bfacf73b768f67095b39a0a12faefcbfed67a0550660
   languageName: node
   linkType: hard
 
-"@storybook/react-vite@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/react-vite@npm:10.6.9"
+"@storybook/react-vite@npm:10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/react-vite@npm:10.6.10"
   dependencies:
     "@joshwooding/vite-plugin-react-docgen-typescript": "npm:^0.7.0"
     "@rollup/pluginutils": "npm:^5.0.2"
-    "@storybook/builder-vite": "npm:10.6.9"
-    "@storybook/react": "npm:10.6.9"
+    "@storybook/builder-vite": "npm:10.6.10"
+    "@storybook/react": "npm:10.6.10"
     empathic: "npm:^2.0.0"
     magic-string: "npm:^1.1.0"
     react-docgen: "npm:^8.0.2"
@@ -3117,22 +3117,22 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.9
+    storybook: ^10.6.10
     typescript: ">= 4.9.x"
     vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/5946d5ba29e6ba86e4dc83d9416bfa8eb2870ef49fc0f47d0ea3dbbeed32fbf54f92b3983c8548610568b8903a65780e414d70a316afc5912e15aa6e65ce3b03
+  checksum: 10c0/034975e8d8bd5d8dbcd4c1baf40e958e12b4ccf01d1f1ea0f20391fbc159dee2741f5d63b91efeff33cda36b11b6b0e7026a61579e31165716ff183d5989139b
   languageName: node
   linkType: hard
 
-"@storybook/react@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/react@npm:10.6.9"
+"@storybook/react@npm:10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/react@npm:10.6.10"
   dependencies:
     "@storybook/global": "npm:^5.0.0"
-    "@storybook/react-dom-shim": "npm:10.6.9"
+    "@storybook/react-dom-shim": "npm:10.6.10"
     react-docgen: "npm:^8.0.2"
     react-docgen-typescript: "npm:^2.2.2"
   peerDependencies:
@@ -3140,7 +3140,7 @@ __metadata:
     "@types/react-dom": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.9
+    storybook: ^10.6.10
     typescript: ">= 4.9.x"
   peerDependenciesMeta:
     "@types/react":
@@ -3149,7 +3149,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10c0/fcc507a4fadfcff2f16abe4ec410d54139a176587385934d0b0f2cc79128bcc1710370d90e70307d1a4f77b5f54ac1c2ac010cc53c304177bb2124d354ed4c1a
+  checksum: 10c0/a52737c3027750118527f31269fb5ffbd533e99be971a197ef05666a74bfab9ee2510427e6fed67f25522ce14a465c12b014b15c0896e1df1f3536ff5d934aca
   languageName: node
   linkType: hard
 
@@ -3809,18 +3809,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zenstackhq/cli@npm:^3.10.3":
-  version: 3.10.3
-  resolution: "@zenstackhq/cli@npm:3.10.3"
+"@zenstackhq/cli@npm:^3.10.4":
+  version: 3.10.4
+  resolution: "@zenstackhq/cli@npm:3.10.4"
   dependencies:
     "@hono/node-server": "npm:^1.13.8"
-    "@zenstackhq/common-helpers": "npm:3.10.3"
-    "@zenstackhq/language": "npm:3.10.3"
-    "@zenstackhq/orm": "npm:3.10.3"
-    "@zenstackhq/plugin-policy": "npm:3.10.3"
-    "@zenstackhq/schema": "npm:3.10.3"
-    "@zenstackhq/sdk": "npm:3.10.3"
-    "@zenstackhq/server": "npm:3.10.3"
+    "@zenstackhq/common-helpers": "npm:3.10.4"
+    "@zenstackhq/language": "npm:3.10.4"
+    "@zenstackhq/orm": "npm:3.10.4"
+    "@zenstackhq/plugin-policy": "npm:3.10.4"
+    "@zenstackhq/schema": "npm:3.10.4"
+    "@zenstackhq/sdk": "npm:3.10.4"
+    "@zenstackhq/server": "npm:3.10.4"
     chokidar: "npm:^5.0.0"
     colors: "npm:1.4.0"
     commander: "npm:^8.3.0"
@@ -3852,38 +3852,38 @@ __metadata:
   bin:
     zen: bin/cli
     zenstack: bin/cli
-  checksum: 10c0/f6109c1bbb0ae6457573efbe212bf5f50266fa79c44d0aa4b8320e1831dc0ff5f70e7c7c4f7d45f340ce5e19a8aeabe9ee58b94fc3790cad264e85d64f3bb2b8
+  checksum: 10c0/ccfc1aa8da6f84d02e0ba38d80ae5191bd11723e9daffde2d53afbd4d252468bc96960aae7d57ae4a7326a27c809fc06ad38e441c142a6478dc79c5d48bd8f2a
   languageName: node
   linkType: hard
 
-"@zenstackhq/common-helpers@npm:3.10.3":
-  version: 3.10.3
-  resolution: "@zenstackhq/common-helpers@npm:3.10.3"
-  checksum: 10c0/97b884e6d1678258e0c83571797b6e912ac276011bd4a45a6f61a7f6d2c2f4169ef3b0a6a5d561f74f9e33ba73ee1ce648ae244e1fcf497a97b53578aae47c9b
+"@zenstackhq/common-helpers@npm:3.10.4":
+  version: 3.10.4
+  resolution: "@zenstackhq/common-helpers@npm:3.10.4"
+  checksum: 10c0/bf23b1235b6093e54ffdbe916fe6b9797826e520a950ccb94d55a38d214ea055b31b9d378f0cd6ac6f3fedfbc8e19714bfa9d3fb4f96cb675e8544d405887326
   languageName: node
   linkType: hard
 
-"@zenstackhq/language@npm:3.10.3":
-  version: 3.10.3
-  resolution: "@zenstackhq/language@npm:3.10.3"
+"@zenstackhq/language@npm:3.10.4":
+  version: 3.10.4
+  resolution: "@zenstackhq/language@npm:3.10.4"
   dependencies:
-    "@zenstackhq/common-helpers": "npm:3.10.3"
+    "@zenstackhq/common-helpers": "npm:3.10.4"
     langium: "npm:4.2.4"
     pluralize: "npm:^8.0.0"
     ts-pattern: "npm:^5.7.1"
     vscode-languageserver: "npm:^9.0.1"
-  checksum: 10c0/2552965c5a61a0a7117a9a8ab6aeb5f0bb58fa884121160a4e6eb43ba12f212d89d23d8d3456b4243df1d655f84a4e21e7e151318a5d87364d28e15b571b87b2
+  checksum: 10c0/50fd229e3581760beef475d4cd841b0743a560c81a0b2f7500d773d7bbe931bd4e44f13e271d4212d0f2976889b9253cc27f547d1cddb82a1032dce73210885e
   languageName: node
   linkType: hard
 
-"@zenstackhq/orm@npm:3.10.3, @zenstackhq/orm@npm:^3.10.3":
-  version: 3.10.3
-  resolution: "@zenstackhq/orm@npm:3.10.3"
+"@zenstackhq/orm@npm:3.10.4, @zenstackhq/orm@npm:^3.10.4":
+  version: 3.10.4
+  resolution: "@zenstackhq/orm@npm:3.10.4"
   dependencies:
     "@paralleldrive/cuid2": "npm:^2.2.2"
-    "@zenstackhq/common-helpers": "npm:3.10.3"
-    "@zenstackhq/schema": "npm:3.10.3"
-    "@zenstackhq/zod": "npm:3.10.3"
+    "@zenstackhq/common-helpers": "npm:3.10.4"
+    "@zenstackhq/schema": "npm:3.10.4"
+    "@zenstackhq/zod": "npm:3.10.4"
     cuid: "npm:^3.0.0"
     decimal.js: "npm:^10.4.3"
     json-stable-stringify: "npm:^1.3.0"
@@ -3910,51 +3910,51 @@ __metadata:
       optional: true
     sql.js:
       optional: true
-  checksum: 10c0/9daa2fa5aa3307615f067a9daa33cc4033ec1cbee3921f4c25bdeca84ed26c46fc016de622b09dd668b10d013164997260926267c6889e9eff4b0e07b0cce3b9
+  checksum: 10c0/686aa7f9c9105f68babd1932cdf9a57a8fe94fef5a1cbe0124b43db10500a0c4cca2e84e3bccb0c6760d4de26b2b7b4152ddda14cddcec058ad2f58a0d42fbe0
   languageName: node
   linkType: hard
 
-"@zenstackhq/plugin-policy@npm:3.10.3":
-  version: 3.10.3
-  resolution: "@zenstackhq/plugin-policy@npm:3.10.3"
+"@zenstackhq/plugin-policy@npm:3.10.4":
+  version: 3.10.4
+  resolution: "@zenstackhq/plugin-policy@npm:3.10.4"
   dependencies:
-    "@zenstackhq/common-helpers": "npm:3.10.3"
-    "@zenstackhq/orm": "npm:3.10.3"
+    "@zenstackhq/common-helpers": "npm:3.10.4"
+    "@zenstackhq/orm": "npm:3.10.4"
     ts-pattern: "npm:^5.7.1"
   peerDependencies:
     kysely: ~0.29.0
-  checksum: 10c0/5998ea4afa69985ce0d7aa66237cd9986cfb3d94df894021c0a517ec3ddb3111c2de81535e2790452047330c8bb44d970e9e39c1e0edd4dce58a572fc8dab685
+  checksum: 10c0/e4702bf34630c445330f060b73c6fd273d42adff76e3c19f7c070df43c9b95c86142ce40a892bf9319190548edacea5d21e79006d1fd677fca602ef05e985d65
   languageName: node
   linkType: hard
 
-"@zenstackhq/schema@npm:3.10.3, @zenstackhq/schema@npm:^3.10.3":
-  version: 3.10.3
-  resolution: "@zenstackhq/schema@npm:3.10.3"
+"@zenstackhq/schema@npm:3.10.4, @zenstackhq/schema@npm:^3.10.4":
+  version: 3.10.4
+  resolution: "@zenstackhq/schema@npm:3.10.4"
   dependencies:
     decimal.js: "npm:^10.4.3"
-  checksum: 10c0/7e02a71e246b16e9fb109acdae8c89f91ef22358441e6ce21e83d1a7075ae941c9585ea700f2e9e68b3aedac89f1e2d31281d95a9ade1edf897d17ca75812d75
+  checksum: 10c0/b85dc910e51c22b6d89d572d4b9f2aeedfcbd91cc97dc33de98a43c527ca9429dfd07e540f1842a0a799293be52d78120c34cfa45c6f797ad005e1c2129a1760
   languageName: node
   linkType: hard
 
-"@zenstackhq/sdk@npm:3.10.3":
-  version: 3.10.3
-  resolution: "@zenstackhq/sdk@npm:3.10.3"
+"@zenstackhq/sdk@npm:3.10.4":
+  version: 3.10.4
+  resolution: "@zenstackhq/sdk@npm:3.10.4"
   dependencies:
-    "@zenstackhq/common-helpers": "npm:3.10.3"
-    "@zenstackhq/language": "npm:3.10.3"
+    "@zenstackhq/common-helpers": "npm:3.10.4"
+    "@zenstackhq/language": "npm:3.10.4"
     langium: "npm:4.2.4"
     ts-pattern: "npm:^5.7.1"
     typescript: "npm:^6.0.3"
-  checksum: 10c0/88f375aeddfca29a2ba86c2fa8cf690ba9247bc3769b41fd0708cf07d695ce4c86a192eef79a3d51a725709e71e7dc1df2a98dde1d2c2295683af80f400a5886
+  checksum: 10c0/6463b7f3c70eca76828b7fd59179edf54e4b8c5f9954f4572e2216dc357b21f2a048193547d67bf7c695f4f69bec0da10aeb63a3c88f6c6835a429cb7e461445
   languageName: node
   linkType: hard
 
-"@zenstackhq/server@npm:3.10.3":
-  version: 3.10.3
-  resolution: "@zenstackhq/server@npm:3.10.3"
+"@zenstackhq/server@npm:3.10.4":
+  version: 3.10.4
+  resolution: "@zenstackhq/server@npm:3.10.4"
   dependencies:
-    "@zenstackhq/common-helpers": "npm:3.10.3"
-    "@zenstackhq/orm": "npm:3.10.3"
+    "@zenstackhq/common-helpers": "npm:3.10.4"
+    "@zenstackhq/orm": "npm:3.10.4"
     decimal.js: "npm:^10.4.3"
     openapi-types: "npm:^12.1.3"
     superjson: "npm:^2.2.3"
@@ -3992,19 +3992,19 @@ __metadata:
       optional: true
     nuxt:
       optional: true
-  checksum: 10c0/030e54c4de8d36fe1dd4dbc1b8a0aa8432466454de2c02167917c177d485881cf6404e727b9f912375227fa56c567a27fddfd7a932977059d9c90089c4b66750
+  checksum: 10c0/8eed3f92c9eb208d8c3ab47363a73be3bab7905cd8ce446706821897e20f1f779ff9f7b6ef6c44e2194ce476f278f9897e086f545b91258c680a4d24ac33daf4
   languageName: node
   linkType: hard
 
-"@zenstackhq/zod@npm:3.10.3":
-  version: 3.10.3
-  resolution: "@zenstackhq/zod@npm:3.10.3"
+"@zenstackhq/zod@npm:3.10.4":
+  version: 3.10.4
+  resolution: "@zenstackhq/zod@npm:3.10.4"
   dependencies:
-    "@zenstackhq/schema": "npm:3.10.3"
+    "@zenstackhq/schema": "npm:3.10.4"
     decimal.js: "npm:^10.4.3"
   peerDependencies:
     zod: ^4.0.0
-  checksum: 10c0/766e67763424ecaf02203ddae12cf9f7c61f09754f4327e8bcb64c81643012fb53217e3a7ad96e660e73d942dea1154d9511e015105fc43c58e2ef3edd539d81
+  checksum: 10c0/be5d5598d56446e133e83098569a385c6ae5adc64b8cd42ae5b924302f06eb4cccad5de4a37351d0c6f4c5e238979f16dae2b4a74559e31fbcd40b470b334639
   languageName: node
   linkType: hard
 
@@ -6537,9 +6537,9 @@ __metadata:
     "@radix-ui/react-slot": "npm:^1.5.0"
     "@radix-ui/react-switch": "npm:^1.4.1"
     "@sqlite.org/sqlite-wasm": "npm:^3.54.1-build1"
-    "@storybook/addon-docs": "npm:^10.6.9"
-    "@storybook/addon-themes": "npm:^10.6.9"
-    "@storybook/nextjs-vite": "npm:^10.6.9"
+    "@storybook/addon-docs": "npm:^10.6.10"
+    "@storybook/addon-themes": "npm:^10.6.10"
+    "@storybook/nextjs-vite": "npm:^10.6.10"
     "@tailwindcss/postcss": "npm:^4.3.5"
     "@types/node": "npm:^26.6.11"
     "@types/pg": "npm:^8.23.1"
@@ -6549,9 +6549,9 @@ __metadata:
     "@vercel/analytics": "npm:^2.0.1"
     "@vitest/coverage-v8": "npm:^5.1.2"
     "@xyflow/react": "npm:^13.0.3"
-    "@zenstackhq/cli": "npm:^3.10.3"
-    "@zenstackhq/orm": "npm:^3.10.3"
-    "@zenstackhq/schema": "npm:^3.10.3"
+    "@zenstackhq/cli": "npm:^3.10.4"
+    "@zenstackhq/orm": "npm:^3.10.4"
+    "@zenstackhq/schema": "npm:^3.10.4"
     babel-plugin-react-compiler: "npm:^1.0.0"
     browser-image-compression: "npm:^2.0.2"
     class-variance-authority: "npm:^0.7.1"
@@ -6585,8 +6585,8 @@ __metadata:
     rich-textarea: "npm:0.28.0"
     sharp: "npm:^0.35.6"
     slick-carousel: "npm:^2.0.0"
-    storybook: "npm:^10.6.9"
-    tailwind-merge: "npm:^3.7.1"
+    storybook: "npm:^10.6.10"
+    tailwind-merge: "npm:^3.7.2"
     tailwindcss: "npm:^4.3.5"
     tailwindcss-animate: "npm:^1.0.7"
     typescript: "npm:^6.0.3"
@@ -8251,9 +8251,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"storybook@npm:^10.6.9":
-  version: 10.6.9
-  resolution: "storybook@npm:10.6.9"
+"storybook@npm:^10.6.10":
+  version: 10.6.10
+  resolution: "storybook@npm:10.6.10"
   dependencies:
     "@storybook/global": "npm:^5.0.0"
     "@storybook/icons": "npm:^2.0.2"
@@ -8285,7 +8285,7 @@ __metadata:
       optional: true
   bin:
     storybook: ./dist/bin/dispatcher.js
-  checksum: 10c0/95a5db1cd2132e2dbb28855d8b83aa4395295bac42580ab781bcb34fcdb9d63dfe459cb25159e2a31f146a41373bb035574e8190bbddb92fbff507a2c0278efc
+  checksum: 10c0/0eba05491443690c4e14f4f9ce93efd911fb3657d4e1cbfbb70d165d6bcd88beac4f0a5fbb36041028cc24f7def402a05399c0e77a7b06d6f6408a42eda04c3a
   languageName: node
   linkType: hard
 
@@ -8427,10 +8427,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tailwind-merge@npm:^3.7.1":
-  version: 3.7.1
-  resolution: "tailwind-merge@npm:3.7.1"
-  checksum: 10c0/ff35907809ab2712a652fc9a9dfa89a215bb0f7a8065071cffc806076d7a143dc2ed8271be84b98d31004984b5dfdca7ec2276d121085322e55abe68b4e80ac5
+"tailwind-merge@npm:^3.7.2":
+  version: 3.7.2
+  resolution: "tailwind-merge@npm:3.7.2"
+  checksum: 10c0/a949aea0767e6e13f2854d947c41f8a6085989d718b7e798b70029cfd9593b0223460a66489786ab93b91e6e6d69547c158ac74f08954b1d4193603d057eee2a
   languageName: node
   linkType: hard
 
@@ -8826,9 +8826,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite-plugin-storybook-nextjs@npm:10.6.9":
-  version: 10.6.9
-  resolution: "vite-plugin-storybook-nextjs@npm:10.6.9"
+"vite-plugin-storybook-nextjs@npm:10.6.10":
+  version: 10.6.10
+  resolution: "vite-plugin-storybook-nextjs@npm:10.6.10"
   dependencies:
     "@next/env": "npm:^15.0.0 || ^16.0.0"
     "@rollup/pluginutils": "npm:^5.0.2"
@@ -8841,9 +8841,9 @@ __metadata:
     vite-tsconfig-paths: "npm:^5.1.4"
   peerDependencies:
     next: ^14.1.0 || ^15.0.0 || ^16.0.0
-    storybook: ^10.6.9
+    storybook: ^10.6.10
     vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-  checksum: 10c0/89ce2dde56dc2dc5cbe153ac845f5a6bb611f78a0f9c75c05181ca3e9c8bfb0132373aa78554e88eac7885cb2a26fa887f0a507cf7ffa35b3d945770884de2f9
+  checksum: 10c0/e9c8088b7526b715bbfc8ec9cfe23eecf77b3dfb223c46d2a2b7561fa9163bcc3ba0e74beb10057c4cf78633b006270fc9208d7c90e9dc3a9fa7cf114a22c307
   languageName: node
   linkType: hard
 
