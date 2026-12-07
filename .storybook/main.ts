@@ -7,7 +7,9 @@ const config: StorybookConfig = {
   framework: { name: '@storybook/nextjs-vite', options: {} },
   staticDirs: ['../public', { from: './assets', to: '/storybook-assets' }],
   stories: ['../src/**/*.stories.@(ts|tsx)'],
-  storySorts: [{ order: ['App', ['Status', 'Panels', 'Settings', 'Timeline'], 'UI'] }],
+  storySorts: [
+    { order: ['App', ['Status', 'Panels', 'Settings', 'Timeline'], 'UI'] },
+  ],
   async viteFinal(config) {
     // Resolve both absolute/baseUrl and relative imports at the I/O boundary.
     const replacements = new Map(
