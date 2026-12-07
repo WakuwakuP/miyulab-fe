@@ -18,11 +18,6 @@ const preview: Preview = {
     controls: { matchers: { color: /(background|color)$/i, date: /Date$/i } },
     layout: 'centered',
     nextjs: { appDirectory: true },
-    options: {
-      storySort: {
-        order: ['App', ['Status', 'Panels', 'Settings', 'Timeline'], 'UI'],
-      },
-    },
     viewport: { options: MINIMAL_VIEWPORTS },
   },
   tags: ['autodocs'],
