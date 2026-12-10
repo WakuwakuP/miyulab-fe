@@ -28,7 +28,7 @@ Mastodon / Pleroma / Friendica / Firefish / Misskey 互換バックエンドの 
 
 ## セットアップ
 
-Node.js 24 系と Corepack の利用を推奨します。パッケージマネージャーはリポジトリ内で Yarn 4.17.0 に固定されています。
+Node.js 26 系と Corepack の利用を推奨します。パッケージマネージャーはリポジトリ内で Yarn 4.17.0 に固定されています。
 
 ```bash
 corepack enable
@@ -102,7 +102,7 @@ NEXT_PUBLIC_TIMELINE_QUERY_LIMIT=50
 | `yarn test:run` | Vitest を 1 回実行 |
 | `yarn test:watch` | Vitest を watch モードで実行 |
 | `yarn test:coverage` | Vitest のカバレッジ付き実行 |
-| `yarn test:mutation` | Query IR の executor 全体に対してミューテーションテストを実行（Node.js 24 以降） |
+| `yarn test:mutation` | Query IR の executor 全体に対してミューテーションテストを実行（Node.js 26 以降） |
 | `yarn generate` | ZenStack の生成処理 |
 | `yarn copy:sqlite-wasm` | `@sqlite.org/sqlite-wasm` の配布ファイルを `public/` にコピー |
 

@@ -93,7 +93,7 @@ yarn dev          # HTTPS dev server, includes SQLite WASM copy
 ./node_modules/.bin/next dev --port 3000  # headless/local HTTP dev server
 ```
 
-Node.js 24 is expected in CI. In Ubuntu-style cloud shells, put `/home/ubuntu/.nvm/versions/node/v24.16.0/bin` before `/exec-daemon/node` on `PATH`.
+Node.js 26.15.0 is expected in CI. In Ubuntu-style cloud shells, put `/home/ubuntu/.nvm/versions/node/v26.15.0/bin` before `/exec-daemon/node` on `PATH`.
 
 ## NOTES
 
