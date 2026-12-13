@@ -39,19 +39,9 @@ export type DbDiagnosticRequestType =
   (typeof DB_DIAGNOSTIC_REQUEST_TYPES)[number]
 export type DbDiagnosticKind = 'priority' | 'other' | 'timeline' | 'input'
 export type DbDiagnosticTimeline =
-  | 'home'
-  | 'local'
-  | 'public'
-  | 'tag'
-  | 'notification'
-  | 'none'
+  'home' | 'local' | 'public' | 'tag' | 'notification' | 'none'
 export type DbDiagnosticVerb =
-  | 'SELECT'
-  | 'INSERT'
-  | 'UPDATE'
-  | 'DELETE'
-  | 'PRAGMA'
-  | 'OTHER'
+  'SELECT' | 'INSERT' | 'UPDATE' | 'DELETE' | 'PRAGMA' | 'OTHER'
 export type DbDiagnosticOutcome = 'success' | 'error' | 'timeout' | 'cancelled'
 export type DbDiagnosticQueues = {
   priority: number

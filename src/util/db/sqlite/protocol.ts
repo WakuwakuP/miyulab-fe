@@ -418,10 +418,7 @@ export type BatchEnrichResult = {
 }
 
 export type StepResult =
-  | IdCollectResult
-  | MergeResult
-  | DetailFetchResult
-  | BatchEnrichResult
+  IdCollectResult | MergeResult | DetailFetchResult | BatchEnrichResult
 
 export type QueryPlanResult = {
   stepResults: StepResult[]

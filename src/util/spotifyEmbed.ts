@@ -14,12 +14,7 @@ const SPOTIFY_ID_PATTERN = /^[\w-]+$/
 const SPOTIFY_EMBED_BASE = 'https://open.spotify.com'
 
 export type SpotifyEmbedType =
-  | 'album'
-  | 'episode'
-  | 'playlist'
-  | 'podcast'
-  | 'show'
-  | 'track'
+  'album' | 'episode' | 'playlist' | 'podcast' | 'show' | 'track'
 
 export type SpotifyEmbedTarget = {
   id: string

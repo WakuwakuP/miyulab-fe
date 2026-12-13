@@ -31,10 +31,7 @@ export type QueueKind = 'priority' | 'other' | 'timeline'
 
 /** キュー処理優先度プリセット名 */
 export type QueuePriorityPreset =
-  | 'auto'
-  | 'balanced'
-  | 'default'
-  | 'other-first'
+  'auto' | 'balanced' | 'default' | 'other-first'
 
 /** キュー処理優先度の設定値 */
 export type QueuePriorityConfig = {

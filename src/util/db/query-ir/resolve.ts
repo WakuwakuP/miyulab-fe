@@ -12,11 +12,7 @@ import type {
 import { TABLE_REGISTRY } from './registry'
 
 export type JoinStrategy =
-  | 'direct'
-  | 'inner-join'
-  | 'exists'
-  | 'scalar-subquery'
-  | 'not-exists'
+  'direct' | 'inner-join' | 'exists' | 'scalar-subquery' | 'not-exists'
 
 export type TableDependency = {
   table: string

@@ -9,11 +9,7 @@ import { acquireStream, releaseStream } from './MisskeyStreamPool'
 import { mapNoteToStatus, mapNotification } from './mappers'
 
 type ChannelType =
-  | 'homeTimeline'
-  | 'localTimeline'
-  | 'globalTimeline'
-  | 'hashtag'
-  | 'main'
+  'homeTimeline' | 'localTimeline' | 'globalTimeline' | 'hashtag' | 'main'
 
 /**
  * misskey-js の Stream/Connection を megalodon の WebSocketInterface でラップするアダプター

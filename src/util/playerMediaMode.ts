@@ -8,11 +8,7 @@ export const PLAYABLE_ATTACHMENT_TYPES = ['audio', 'video', 'gifv'] as const
 export type PlayableAttachmentType = (typeof PLAYABLE_ATTACHMENT_TYPES)[number]
 
 export type PlayerMediaMode =
-  | 'native'
-  | 'iframe'
-  | 'fallback'
-  | 'image'
-  | 'none'
+  'native' | 'iframe' | 'fallback' | 'image' | 'none'
 
 /** Which external media platform a URL resolves to, if any. */
 export type PlayerEmbedProvider = 'spotify' | 'youtube' | null

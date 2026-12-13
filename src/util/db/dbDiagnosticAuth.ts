@@ -122,8 +122,7 @@ export type DbDiagnosticAuthorizationTarget =
   | { success: false; error: string }
 
 export type DbDiagnosticAuthorizeResult =
-  | { success: true }
-  | { success: false; error: string }
+  { success: true } | { success: false; error: string }
 
 export const DB_DIAGNOSTIC_AUTH_DEADLINE_MS = 30_000
 

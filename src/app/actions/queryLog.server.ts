@@ -21,8 +21,7 @@ export type QueryLogInput = {
 
 /** Server Action のレスポンス型 */
 type CreateQueryLogsResult =
-  | { success: true; count: number }
-  | { success: false; error: string }
+  { success: true; count: number } | { success: false; error: string }
 
 /** サーバー側のバリデーション閾値（ミリ秒） */
 const MIN_DURATION_MS = 1000

@@ -109,9 +109,7 @@ export type BackendFilterComposite = {
 }
 
 export type BackendFilter =
-  | BackendFilterAll
-  | BackendFilterComposite
-  | BackendFilterSingle
+  BackendFilterAll | BackendFilterComposite | BackendFilterSingle
 
 /**
  * タグタイムラインのフィルタ条件
