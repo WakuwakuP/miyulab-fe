@@ -19,13 +19,7 @@ export type PanelRoute =
 // --- Types for GettingStarted selected state ---
 
 export type GettingStartedView =
-  | 'bookmark'
-  | 'dm'
-  | 'setting'
-  | 'timeline'
-  | 'accounts'
-  | 'database'
-  | null
+  'bookmark' | 'dm' | 'setting' | 'timeline' | 'accounts' | 'database' | null
 
 // --- Route parsing ---
 

@@ -152,11 +152,7 @@ export type FilterNode =
 export type CompositeNode = MergeNode | TagCombination
 
 export type QueryNode =
-  | SourceNode
-  | FilterNode
-  | CompositeNode
-  | SortSpec
-  | Pagination
+  SourceNode | FilterNode | CompositeNode | SortSpec | Pagination
 
 // --------------- QueryPlan ---------------
 
@@ -375,10 +371,7 @@ export type OutputNodeV2 = {
 }
 
 export type QueryNodeV2 =
-  | GetIdsNode
-  | LookupRelatedNode
-  | MergeNodeV2
-  | OutputNodeV2
+  GetIdsNode | LookupRelatedNode | MergeNodeV2 | OutputNodeV2
 
 export type QueryPlanV2Node = {
   id: string

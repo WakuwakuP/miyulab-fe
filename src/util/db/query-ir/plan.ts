@@ -69,10 +69,7 @@ export type BatchEnrichStep = {
 
 /** Union of all execution step types */
 export type ExecutionStep =
-  | IdCollectStep
-  | MergeStep
-  | DetailFetchStep
-  | BatchEnrichStep
+  IdCollectStep | MergeStep | DetailFetchStep | BatchEnrichStep
 
 /** Complete execution plan */
 export type ExecutionPlan = {

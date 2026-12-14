@@ -28,11 +28,7 @@ import { AppsContext } from './AppsProvider'
  * 5. streaming        — WebSocket ストリーミング接続完了
  */
 export type StartupPhase =
-  | 'init'
-  | 'db-ready'
-  | 'timeline-displayed'
-  | 'rest-fetched'
-  | 'streaming'
+  'init' | 'db-ready' | 'timeline-displayed' | 'rest-fetched' | 'streaming'
 
 const PHASE_ORDER: readonly StartupPhase[] = [
   'init',
