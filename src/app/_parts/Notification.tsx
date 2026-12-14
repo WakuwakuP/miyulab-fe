@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 
-import { ProxyImage } from 'app/_parts/ProxyImage'
+import { Avatar } from 'app/_parts/Avatar'
 import { Status } from 'app/_parts/Status'
 import { TruncatedDisplayName } from 'app/_parts/TruncatedDisplayName'
 
@@ -201,13 +201,11 @@ const NotificationContent = ({
               {scrolling ? (
                 <AvatarPlaceholder />
               ) : (
-                <ProxyImage
-                  alt="avatar"
+                <Avatar
                   className="h-12 w-12 flex-none rounded-lg object-contain"
                   disableContextMenu
-                  height={48}
-                  src={notification.account?.avatar ?? ''}
-                  width={48}
+                  size={48}
+                  src={notification.account?.avatar}
                 />
               )}
               <span className="min-w-0 w-0 flex-1 overflow-hidden pl-2">
@@ -250,13 +248,11 @@ const NotificationContent = ({
               {scrolling ? (
                 <AvatarPlaceholder />
               ) : (
-                <ProxyImage
-                  alt="avatar"
+                <Avatar
                   className="h-12 w-12 flex-none rounded-lg object-contain"
                   disableContextMenu
-                  height={48}
-                  src={notification.account?.avatar ?? ''}
-                  width={48}
+                  size={48}
+                  src={notification.account?.avatar}
                 />
               )}
               <span className="min-w-0 w-0 flex-1 overflow-hidden pl-2">
@@ -302,13 +298,11 @@ const NotificationContent = ({
               {scrolling ? (
                 <AvatarPlaceholder />
               ) : (
-                <ProxyImage
-                  alt="avatar"
+                <Avatar
                   className="h-12 w-12 flex-none rounded-lg object-contain"
                   disableContextMenu
-                  height={48}
-                  src={notification.account?.avatar ?? ''}
-                  width={48}
+                  size={48}
+                  src={notification.account?.avatar}
                 />
               )}
               <span className="min-w-0 w-0 flex-1 overflow-hidden pl-2">
@@ -359,13 +353,11 @@ const NotificationContent = ({
               {scrolling ? (
                 <AvatarPlaceholder />
               ) : (
-                <ProxyImage
-                  alt="avatar"
+                <Avatar
                   className="h-12 w-12 flex-none rounded-lg object-contain"
                   disableContextMenu
-                  height={48}
-                  src={notification.account?.avatar ?? ''}
-                  width={48}
+                  size={48}
+                  src={notification.account?.avatar}
                 />
               )}
               <span className="min-w-0 w-0 flex-1 overflow-hidden pl-2">
@@ -399,13 +391,11 @@ const NotificationContent = ({
               {scrolling ? (
                 <AvatarPlaceholder />
               ) : (
-                <ProxyImage
-                  alt="avatar"
+                <Avatar
                   className="h-12 w-12 flex-none rounded-lg object-contain"
                   disableContextMenu
-                  height={48}
-                  src={notification.account?.avatar ?? ''}
-                  width={48}
+                  size={48}
+                  src={notification.account?.avatar}
                 />
               )}
               <span className="min-w-0 w-0 flex-1 overflow-hidden pl-2">

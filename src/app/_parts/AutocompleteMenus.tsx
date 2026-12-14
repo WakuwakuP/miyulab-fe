@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 'use client'
 
-import { ProxyImage } from 'app/_parts/ProxyImage'
+import { Avatar } from 'app/_parts/Avatar'
 import type { Entity } from 'megalodon'
 import * as Emoji from 'node-emoji'
 import type { CSSProperties, KeyboardEvent, ReactNode } from 'react'
@@ -132,13 +132,12 @@ export const MentionMenu = ({
           layout="block"
           selected={index === i}
         >
-          <ProxyImage
+          <Avatar
             alt={char.display_name}
             className="mr-2 inline-block h-8 w-8 rounded-full"
             disableContextMenu
-            height={32}
+            size={32}
             src={char.avatar}
-            width={32}
           />
           <span>{`@${char.acct}`}</span>
         </AutocompleteMenuItem>
