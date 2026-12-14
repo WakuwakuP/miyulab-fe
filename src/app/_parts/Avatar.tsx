@@ -12,7 +12,7 @@ export const normalizeAvatarSrc = (
   src: string | null | undefined,
 ): string | undefined => {
   const trimmed = src?.trim()
-  return trimmed ? trimmed : undefined
+  return trimmed || undefined
 }
 
 type AvatarPlaceholderProps = {
