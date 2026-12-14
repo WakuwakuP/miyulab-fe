@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 'use client'
 
-import { ProxyImage } from 'app/_parts/ProxyImage'
+import { Avatar } from 'app/_parts/Avatar'
 import { TruncatedDisplayName } from 'app/_parts/TruncatedDisplayName'
 import { Visibility } from 'app/_parts/Visibility'
 
@@ -51,15 +51,13 @@ export const UserInfo = ({
                 ].join(' ')}
               />
             ) : (
-              <ProxyImage
-                alt="avatar"
+              <Avatar
                 className={[
                   'rounded-lg object-contain',
                   small ? 'h-6 w-6' : 'h-12 w-12',
                 ].join(' ')}
-                height={small ? 24 : 48}
+                size={small ? 24 : 48}
                 src={account.avatar}
-                width={small ? 24 : 48}
               />
             )}
             {account.bot === true && (

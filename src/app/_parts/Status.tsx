@@ -2,6 +2,7 @@
 'use client'
 
 import { Actions } from 'app/_parts/Actions'
+import { Avatar } from 'app/_parts/Avatar'
 import { Card } from 'app/_parts/Card'
 import { EditedAt } from 'app/_parts/EditedAt'
 import { EmojiReactions } from 'app/_parts/EmojiReactions'
@@ -39,7 +40,6 @@ import { canPlay } from 'util/PlayerUtils'
 import { AppsContext } from 'util/provider/AppsProvider'
 import { SetDetailContext } from 'util/provider/DetailProvider'
 import { SetPlayerContext } from 'util/provider/PlayerProvider'
-import { toSecureResourceUrl } from 'util/secureResourceUrl'
 
 function QuotePreview({
   parent,
@@ -410,14 +410,14 @@ export const Status = ({
                 className="mr-2 block shrink-0 text-blue-400"
                 size={small ? 16 : 24}
               />
-              <img
-                alt="avatar"
+              <Avatar
                 className={[
                   'block shrink-0 rounded-lg object-contain',
                   small ? 'h-3 w-3' : 'h-6 w-6',
                 ].join(' ')}
-                loading="lazy"
-                src={toSecureResourceUrl(status.account.avatar)}
+                proxy={false}
+                size={small ? 12 : 24}
+                src={status.account.avatar}
               />
               <TruncatedDisplayName
                 className="pl-2"

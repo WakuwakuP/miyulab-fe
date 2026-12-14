@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 'use client'
 
+import { Avatar } from 'app/_parts/Avatar'
 import { Dropzone } from 'app/_parts/Dropzone'
 import { Panel } from 'app/_parts/Panel'
 import { StatusRichTextarea } from 'app/_parts/StatusRichTextarea'
@@ -263,10 +264,11 @@ export const MainPanel = () => {
               <div className="rounded-md bg-gray-500 p-1">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center space-x-1">
-                    <img
+                    <Avatar
                       alt={replyTo.account.display_name}
                       className="h-8 w-8 rounded-md"
-                      loading="lazy"
+                      proxy={false}
+                      size={32}
                       src={replyTo.account.avatar}
                     />
                     <div>

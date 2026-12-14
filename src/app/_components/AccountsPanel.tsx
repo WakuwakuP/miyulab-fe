@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 'use client'
 
-import { ProxyImage } from 'app/_parts/ProxyImage'
+import { Avatar } from 'app/_parts/Avatar'
 import generator, { detector, type Entity } from 'megalodon'
 import { useContext, useEffect, useMemo, useState } from 'react'
 import { createPortal } from 'react-dom'
@@ -194,12 +194,10 @@ export const AccountsPanel = () => {
       <div>
         {accountsMemo.map(({ app, account }, index) => (
           <div className="flex items-center" key={account.id}>
-            <ProxyImage
-              alt="avatar"
+            <Avatar
               className="h-12 w-12 flex-none rounded-lg object-contain"
-              height={48}
+              size={48}
               src={account.avatar}
-              width={48}
             />
             <div className="truncate">
               {account.display_name} @{account.acct}

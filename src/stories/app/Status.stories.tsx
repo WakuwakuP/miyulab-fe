@@ -27,6 +27,14 @@ type Story = StoryObj<typeof meta>
 export const Default: Story = {}
 export const WithImage: Story = { args: { status: mediaStatus } }
 export const Reblog: Story = { args: { status: boostedStatus } }
+export const NoAvatar: Story = {
+  args: {
+    status: {
+      ...status,
+      account: { ...status.account, avatar: '', avatar_static: '' },
+    },
+  },
+}
 export const Favourited: Story = {
   args: { status: { ...status, favourited: true } },
 }
