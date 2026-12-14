@@ -32,7 +32,7 @@ export const AvatarPlaceholder = ({
   <span
     aria-hidden={label == null ? true : undefined}
     className={cn(
-      'relative inline-block overflow-hidden bg-gray-600 text-gray-400',
+      'relative inline-block shrink-0 overflow-hidden bg-gray-600 text-gray-400',
       className,
     )}
     data-testid="avatar-placeholder"
