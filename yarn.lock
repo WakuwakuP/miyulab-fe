@@ -2654,13 +2654,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/builder-vite@npm:11.0.5":
-  version: 11.0.5
-  resolution: "@storybook/builder-vite@npm:11.0.5"
+"@storybook/builder-vite@npm:11.0.6":
+  version: 11.0.6
+  resolution: "@storybook/builder-vite@npm:11.0.6"
   peerDependencies:
-    storybook: ^11.0.5
+    storybook: ^11.0.6
     vite: ^6.3.0 || ^7.0.0 || ^8.0.0
-  checksum: 10c0/92fc649c760b62f47197a24450ea594726079502018983079272009c9fc7bdc4b7988a1b5d421ad6fe75267be4ca493e5b65e78f6cbff20bb6d3f8733d450922
+  checksum: 10c0/83427f04ffb0ef28fa2029f4f137a8ee12fb6ce27fff6887cb9e53849c229cd032421c5e6af042d4ca9f8b810cd69f56bf444acb7c0e9231bd4ba3cdb65871fd
   languageName: node
   linkType: hard
 
@@ -2680,15 +2680,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/nextjs-vite@npm:^11.0.5":
-  version: 11.0.5
-  resolution: "@storybook/nextjs-vite@npm:11.0.5"
+"@storybook/nextjs-vite@npm:^11.0.6":
+  version: 11.0.6
+  resolution: "@storybook/nextjs-vite@npm:11.0.6"
   dependencies:
-    "@storybook/builder-vite": "npm:11.0.5"
-    "@storybook/react": "npm:11.0.5"
-    "@storybook/react-vite": "npm:11.0.5"
+    "@storybook/builder-vite": "npm:11.0.6"
+    "@storybook/react": "npm:11.0.6"
+    "@storybook/react-vite": "npm:11.0.6"
     styled-jsx: "npm:5.1.6"
-    vite-plugin-storybook-nextjs: "npm:11.0.5"
+    vite-plugin-storybook-nextjs: "npm:11.0.6"
   peerDependencies:
     "@joshwooding/vite-plugin-react-docgen-typescript": ^0.7.0
     "@types/react": ^18.0.0 || ^19.0.0
@@ -2698,7 +2698,7 @@ __metadata:
     react-docgen: ^8.0.2
     react-docgen-typescript: ^2.2.2
     react-dom: ^18.0.0 || ^19.0.0
-    storybook: ^11.0.5
+    storybook: ^11.0.6
     typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
     vite: ^6.3.0 || ^7.0.0 || ^8.0.0
   peerDependenciesMeta:
@@ -2712,23 +2712,23 @@ __metadata:
       optional: true
     react-docgen-typescript:
       optional: true
-  checksum: 10c0/097b5b8b74a0148b524a82c2a3681349dac1b9b4ccc15fb609925895962ba402d4bd7326d49bb1936843eda028748da2c108e1cea90cd1c7ba69238e0ca45371
+  checksum: 10c0/18308ea058ae3f4b1a4e6639adc88634d373fb3cf93ecf2e19ccaa857a9a132b105adb2ce4c177d4425462c4f8de6f144b63bb3954790bf91f6a016e7deeed68
   languageName: node
   linkType: hard
 
-"@storybook/react-vite@npm:11.0.5":
-  version: 11.0.5
-  resolution: "@storybook/react-vite@npm:11.0.5"
+"@storybook/react-vite@npm:11.0.6":
+  version: 11.0.6
+  resolution: "@storybook/react-vite@npm:11.0.6"
   dependencies:
-    "@storybook/builder-vite": "npm:11.0.5"
-    "@storybook/react": "npm:11.0.5"
+    "@storybook/builder-vite": "npm:11.0.6"
+    "@storybook/react": "npm:11.0.6"
   peerDependencies:
     "@joshwooding/vite-plugin-react-docgen-typescript": ^0.7.0
     react: ^18.0.0 || ^19.0.0
     react-docgen: ^8.0.2
     react-docgen-typescript: ^2.2.2
     react-dom: ^18.0.0 || ^19.0.0
-    storybook: ^11.0.5
+    storybook: ^11.0.6
     typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
     vite: ^6.3.0 || ^7.0.0 || ^8.0.0
   peerDependenciesMeta:
@@ -2738,13 +2738,13 @@ __metadata:
       optional: true
     react-docgen-typescript:
       optional: true
-  checksum: 10c0/a9cd7b2b5d57690d0e2884e5f8680a435a62b3713bc4136be06cabc911fb46870a5ef4bd137e51723681195f6ba35f3ebd7d87dc53b6bdd2e8e894f1387e506d
+  checksum: 10c0/2f0ddfd6b724cc680ea4d167d8469f8b01b720acb62ebfc2eaf921de0aa391b00e92b15ac1604ae1b4ce7df80a81fb15c4c6713e905d21e98a74885eff83ae13
   languageName: node
   linkType: hard
 
-"@storybook/react@npm:11.0.5":
-  version: 11.0.5
-  resolution: "@storybook/react@npm:11.0.5"
+"@storybook/react@npm:11.0.6":
+  version: 11.0.6
+  resolution: "@storybook/react@npm:11.0.6"
   peerDependencies:
     "@types/react": ^18.0.0 || ^19.0.0
     "@types/react-dom": ^18.0.0 || ^19.0.0
@@ -2752,7 +2752,7 @@ __metadata:
     react-docgen: ^8.0.2
     react-docgen-typescript: ^2.2.2
     react-dom: ^18.0.0 || ^19.0.0
-    storybook: ^11.0.5
+    storybook: ^11.0.6
     typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
   peerDependenciesMeta:
     "@types/react":
@@ -2763,7 +2763,7 @@ __metadata:
       optional: true
     react-docgen-typescript:
       optional: true
-  checksum: 10c0/dc88a3e52ff5ae673b2ae99f1a2e9e5ff343b27eeea085c0aaabb7cff01553a7db4737a78fb6f1bb89bcf194028ca25d6c8863e233b29ee71909e23d0fbf1718
+  checksum: 10c0/c16d5a4de14b606a1f1cb92b67902f2f1c39d451f095cfe3b661bb4519b8a39dfbe0f483a17161140dd13293e56ea38d9cd610a43b06b93b7f1aeb7b86e73440
   languageName: node
   linkType: hard
 
@@ -5630,7 +5630,7 @@ __metadata:
     "@sqlite.org/sqlite-wasm": "npm:^3.54.1-build1"
     "@storybook/addon-docs": "npm:^11.0.5"
     "@storybook/addon-themes": "npm:^11.0.5"
-    "@storybook/nextjs-vite": "npm:^11.0.5"
+    "@storybook/nextjs-vite": "npm:^11.0.6"
     "@tailwindcss/postcss": "npm:^4.3.5"
     "@types/node": "npm:^26.6.12"
     "@types/pg": "npm:^8.23.1"
@@ -7558,9 +7558,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite-plugin-storybook-nextjs@npm:11.0.5":
-  version: 11.0.5
-  resolution: "vite-plugin-storybook-nextjs@npm:11.0.5"
+"vite-plugin-storybook-nextjs@npm:11.0.6":
+  version: 11.0.6
+  resolution: "vite-plugin-storybook-nextjs@npm:11.0.6"
   dependencies:
     "@next/env": "npm:^15.0.0 || ^16.0.0"
     "@rollup/pluginutils": "npm:^5.0.2"
@@ -7572,10 +7572,10 @@ __metadata:
     ts-dedent: "npm:^2.2.0"
   peerDependencies:
     next: ^15.0.0 || ^16.0.0
-    storybook: ^11.0.5
+    storybook: ^11.0.6
     typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
     vite: ^6.3.0 || ^7.0.0 || ^8.0.0
-  checksum: 10c0/bde06bfbe59a7cba2f11c62da6b0719814fe4d4fafa8d38f7597e06f3971d304f96296a077c822304d327dac5048b193f6748206fb2d5f27340a553b8f580fda
+  checksum: 10c0/0a812db0f74102ff0fa6846e1d180b9cbb111b6bb1a44f7c7d7a8359eec63b9af9ac0f91c2d71d7c75302202d9533aa4bf815422e23c24c4897eeaa61f0b47e6
   languageName: node
   linkType: hard
 

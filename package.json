@@ -51,7 +51,7 @@
     "@mizchi/mutator": "^0.5.8",
     "@storybook/addon-docs": "^11.0.5",
     "@storybook/addon-themes": "^11.0.5",
-    "@storybook/nextjs-vite": "^11.0.5",
+    "@storybook/nextjs-vite": "^11.0.6",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
