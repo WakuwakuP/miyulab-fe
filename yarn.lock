@@ -995,10 +995,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@misskey-dev/emoji-data@npm:17.0.3":
-  version: 17.0.3
-  resolution: "@misskey-dev/emoji-data@npm:17.0.3"
-  checksum: 10c0/d7e43abba64103099917d444afac7b6bdd9fdf3514935bed447a584d401ace074882065300f6aee2e12210dab7f15b735f88d4f9a249dc73ccf05e6259b50533
+"@misskey-dev/emoji-data@npm:17.1.0":
+  version: 17.1.0
+  resolution: "@misskey-dev/emoji-data@npm:17.1.0"
+  checksum: 10c0/3ef890f13994d964917d67ecf668c2e7e7a01741e3a42749dab8b90094826c54905ed407726ad85510673ec71b1e6be7e1b5c94fe7e2cda68cc2b6bd043f2c7b
   languageName: node
   linkType: hard
 
@@ -5438,16 +5438,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.91.0":
-  version: 1.91.0
-  resolution: "lucide-react@npm:1.91.0"
+"lucide-react@npm:^1.92.0":
+  version: 1.92.0
+  resolution: "lucide-react@npm:1.92.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/1264d8f87142e97578658670c3fa025f0249860c9739788c1bb7c5db5b6aa80340b0b29255f76616ef1579bfbe28c47b2d20c73e27b6ddaa48e85d87c65582b3
+  checksum: 10c0/d1d3bf6c90c29d964ace558955af552592c99e1c194f7da554595b6d1c55da745d236d4312a3e1cc9f20629963777fc4650161da61ead175609e149caf6eac1f
   languageName: node
   linkType: hard
 
@@ -5544,12 +5544,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mfm-js@npm:^0.28.0":
-  version: 0.28.0
-  resolution: "mfm-js@npm:0.28.0"
+"mfm-js@npm:^0.29.0":
+  version: 0.29.0
+  resolution: "mfm-js@npm:0.29.0"
   dependencies:
-    "@misskey-dev/emoji-data": "npm:17.0.3"
-  checksum: 10c0/a0741b56c363d8330a9341417987ec26ad521ba5398bd75e02debb6fd2d84374cd479002da17634046f5bdd81a9964319f018a5abf27d018618e792f1ca4d846
+    "@misskey-dev/emoji-data": "npm:17.1.0"
+  checksum: 10c0/fd3d106ab3aa9e2292035264d83d12e55101cfebad98c002a89669b96554e8262faed1ae3a5cc5df9b661802c62b80bfee356decb9acc167ff8240521d1e79bf
   languageName: node
   linkType: hard
 
@@ -5655,9 +5655,9 @@ __metadata:
     husky: "npm:9.1.7"
     jquery: "npm:^4.1.0"
     lint-staged: "npm:^17.7.0"
-    lucide-react: "npm:^1.91.0"
+    lucide-react: "npm:^1.92.0"
     megalodon: "npm:^10.3.1"
-    mfm-js: "npm:^0.28.0"
+    mfm-js: "npm:^0.29.0"
     misskey-js: "npm:^2026.12.0"
     next: "npm:^16.5.2"
     node-emoji: "npm:^2.2.0"
