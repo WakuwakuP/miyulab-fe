@@ -1,6 +1,6 @@
 "use strict";
 (function() {
-	//#region src/bin/sqlite3-opfs-async-proxy.js
+	// src/bin/sqlite3-opfs-async-proxy.js
 	/* @preserve
 	2022-09-16
 	
@@ -120,7 +120,7 @@
 			serialization saves considerable runtime.
 			*/
 			if (state.s11n) return state.s11n;
-			const textDecoder = new TextDecoder(), textEncoder = new TextEncoder("utf-8"), viewU8 = new Uint8Array(state.sabIO, state.sabS11nOffset, state.sabS11nSize), viewDV = new DataView(state.sabIO, state.sabS11nOffset, state.sabS11nSize);
+			const textDecoder = new TextDecoder(), textEncoder = new TextEncoder(), viewU8 = new Uint8Array(state.sabIO, state.sabS11nOffset, state.sabS11nSize), viewDV = new DataView(state.sabIO, state.sabS11nOffset, state.sabS11nSize);
 			state.s11n = Object.create(null);
 			const TypeIds = Object.create(null);
 			TypeIds.number = {
@@ -826,7 +826,7 @@
 					The waitAsync() counterpart of this block can be used by
 					both "opfs" and "opfs-wl", whereas this block can only be
 					used by "opfs". Performance comparisons between the two
-					in high-contention tests have been indecisive.
+					in high-contention tests have been inconclusive.
 					*/
 					if ("not-equal" !== Atomics.wait(state.sabOPView, slotWhichOp, 0, state.asyncIdleWaitTime)) {
 						await releaseImplicitLocks();
@@ -876,5 +876,4 @@
 	else if (isWebLocker && !globalThis.Atomics.waitAsync) wPost("opfs-unavailable", "Missing required Atomics.waitSync() for " + vfsName);
 	else if (!globalThis.FileSystemHandle || !globalThis.FileSystemDirectoryHandle || !globalThis.FileSystemFileHandle?.prototype?.createSyncAccessHandle || !navigator?.storage?.getDirectory) wPost("opfs-unavailable", "Missing required OPFS APIs.");
 	else installAsyncProxy();
-	//#endregion
 })();
