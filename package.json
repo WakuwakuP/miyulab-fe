@@ -23,7 +23,7 @@
     "html-react-parser": "^6.1.15",
     "jquery": "^4.1.0",
     "lucide-react": "^1.96.0",
-    "megalodon": "^10.3.1",
+    "megalodon": "^11.0.0",
     "mfm-js": "^0.29.0",
     "misskey-js": "^2026.12.1",
     "next": "^16.5.3",
