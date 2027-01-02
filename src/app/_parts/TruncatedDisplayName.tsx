@@ -1,7 +1,7 @@
 'use client'
 
-import parse from 'html-react-parser'
 import type { ReactNode } from 'react'
+import { parseFediverseHtml } from 'util/parseFediverseHtml'
 
 /**
  * Truncate mixed text + custom-emoji images inside a flex row.
@@ -27,7 +27,7 @@ export function TruncatedDisplayName({
   html?: string
   title?: string
 }>) {
-  const content = html == null ? children : parse(html)
+  const content = html == null ? children : parseFediverseHtml(html)
 
   if (!flexItem) {
     return (

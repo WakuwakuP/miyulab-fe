@@ -4,11 +4,7 @@
 import { UserInfo } from 'app/_parts/UserInfo'
 
 import { ElementType } from 'domelementtype'
-import parse, {
-  attributesToProps,
-  type DOMNode,
-  domToReact,
-} from 'html-react-parser'
+import { attributesToProps, type DOMNode, domToReact } from 'html-react-parser'
 import type { Entity } from 'megalodon'
 import {
   type ReactNode,
@@ -26,6 +22,10 @@ import type { AccountAddAppIndex } from 'types/types'
 import { replaceEmojis } from 'util/emojiReplacer'
 import { GetClient } from 'util/GetClient'
 import { useAccountStatuses } from 'util/hooks/useAccountStatuses'
+import {
+  parseFediverseHtml,
+  withoutDocumentBaseTags,
+} from 'util/parseFediverseHtml'
 import { AppsContext } from 'util/provider/AppsProvider'
 import { SetDetailContext } from 'util/provider/DetailProvider'
 import { toSecureResourceUrl } from 'util/secureResourceUrl'
@@ -134,7 +134,7 @@ export const AccountDetail = ({ account }: { account: AccountAddAppIndex }) => {
     [account.note, getEmojiText],
   )
 
-  const replace = (node: DOMNode) => {
+  const replace = withoutDocumentBaseTags((node) => {
     if (node.type === ElementType.Tag && node.name === 'a') {
       if (node.attribs.rel === 'tag') {
         return (
@@ -157,7 +157,7 @@ export const AccountDetail = ({ account }: { account: AccountAddAppIndex }) => {
             title={node.attribs.title}
             type="button"
           >
-            {domToReact(node.children as DOMNode[])}
+            {domToReact(node.children as DOMNode[], { replace })}
           </button>
         )
       }
@@ -169,11 +169,11 @@ export const AccountDetail = ({ account }: { account: AccountAddAppIndex }) => {
           rel={[node.attribs.rel, 'noopener noreferrer'].join(' ')}
           target="_blank"
         >
-          {domToReact(node.children as DOMNode[])}
+          {domToReact(node.children as DOMNode[], { replace })}
         </a>
       )
     }
-  }
+  })
 
   // account の詳細データ（note, fields 等）が不足している場合、API で完全なデータを取得する
   useEffect(() => {
@@ -367,7 +367,9 @@ export const AccountDetail = ({ account }: { account: AccountAddAppIndex }) => {
           </div>
         </div>
       )}
-      <div className="content my-2">{parse(accountNote, { replace })}</div>
+      <div className="content my-2">
+        {parseFediverseHtml(accountNote, { replace })}
+      </div>
 
       <div className="m-1 box-border">
         {account.fields.map((field) => (
@@ -383,9 +385,9 @@ export const AccountDetail = ({ account }: { account: AccountAddAppIndex }) => {
             </dt>
             <dd
               className="flex-[1_1_auto] truncate border px-1 py-2"
-              title={innerText(parse(getEmojiText(field.value)))}
+              title={innerText(parseFediverseHtml(getEmojiText(field.value)))}
             >
-              {parse(getEmojiText(field.value), {
+              {parseFediverseHtml(getEmojiText(field.value), {
                 replace,
               })}
             </dd>
