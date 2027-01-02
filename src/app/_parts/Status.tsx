@@ -11,11 +11,7 @@ import { Poll } from 'app/_parts/Poll'
 import { TruncatedDisplayName } from 'app/_parts/TruncatedDisplayName'
 import { UserInfo } from 'app/_parts/UserInfo'
 import { ElementType } from 'domelementtype'
-import parse, {
-  attributesToProps,
-  type DOMNode,
-  domToReact,
-} from 'html-react-parser'
+import { attributesToProps, type DOMNode, domToReact } from 'html-react-parser'
 import type { Entity } from 'megalodon'
 import {
   type KeyboardEvent,
@@ -37,6 +33,10 @@ import {
   publishLocalInteraction,
 } from 'util/hooks/timelineList/localInteraction'
 import { canPlay } from 'util/PlayerUtils'
+import {
+  parseFediverseHtml,
+  withoutDocumentBaseTags,
+} from 'util/parseFediverseHtml'
 import { AppsContext } from 'util/provider/AppsProvider'
 import { SetDetailContext } from 'util/provider/DetailProvider'
 import { SetPlayerContext } from 'util/provider/PlayerProvider'
@@ -213,7 +213,7 @@ export const Status = ({
     [openStatusDetail],
   )
 
-  const replace = (node: DOMNode) => {
+  const replace = withoutDocumentBaseTags((node) => {
     if (node.type === ElementType.Tag && node.name === 'a') {
       const classNames = (node.attribs.class ?? '').split(' ')
       if (
@@ -253,7 +253,7 @@ export const Status = ({
             title={node.attribs.href}
             type="button"
           >
-            {domToReact(node.children as DOMNode[])}
+            {domToReact(node.children as DOMNode[], { replace })}
           </button>
         )
       }
@@ -288,7 +288,7 @@ export const Status = ({
             target="_blank"
             title={`#${node.attribs.href}`}
           >
-            {domToReact(node.children as DOMNode[])}
+            {domToReact(node.children as DOMNode[], { replace })}
           </a>
         )
       }
@@ -329,7 +329,7 @@ export const Status = ({
             target="_blank"
           >
             <RiVideoLine className="mr-1 inline-block" />
-            {domToReact(node.children as DOMNode[])}
+            {domToReact(node.children as DOMNode[], { replace })}
           </a>
         )
       }
@@ -342,11 +342,11 @@ export const Status = ({
           target="_blank"
           title={node.attribs.href}
         >
-          {domToReact(node.children as DOMNode[])}
+          {domToReact(node.children as DOMNode[], { replace })}
         </a>
       )
     }
-  }
+  })
 
   const statusClasses = [
     'box-border',
@@ -439,7 +439,7 @@ export const Status = ({
       )}
       {(status.reblog?.spoiler_text ?? status.spoiler_text) !== '' && (
         <div className="border-b-2 border-b-gray-600 py-2 text-gray-400">
-          {parse(spoilerText, {
+          {parseFediverseHtml(spoilerText, {
             replace,
           })}
         </div>
@@ -453,7 +453,7 @@ export const Status = ({
         tabIndex={0}
       >
         <EditedAt editedAt={status.edited_at} />
-        {parse(contentFormatted, { replace })}
+        {parseFediverseHtml(contentFormatted, { replace })}
       </div>
 
       <Poll

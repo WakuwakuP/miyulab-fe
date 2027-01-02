@@ -5,12 +5,12 @@ import { Avatar } from 'app/_parts/Avatar'
 import { TruncatedDisplayName } from 'app/_parts/TruncatedDisplayName'
 import { Visibility } from 'app/_parts/Visibility'
 
-import parse from 'html-react-parser'
 import type { Entity } from 'megalodon'
 import { useContext, useMemo } from 'react'
 import { RiRobotFill } from 'react-icons/ri'
 import type { AccountAddAppIndex } from 'types/types'
 import { formatDisplayNameHtml } from 'util/formatDisplayName'
+import { parseFediverseHtml } from 'util/parseFediverseHtml'
 import { SetDetailContext } from 'util/provider/DetailProvider'
 
 export const UserInfo = ({
@@ -75,7 +75,7 @@ export const UserInfo = ({
             <span className="min-w-0 w-0 flex-1 overflow-hidden pl-2">
               <span className="flex w-full min-w-0 items-center justify-between gap-1">
                 <TruncatedDisplayName title={account.display_name}>
-                  {parse(displayName)}
+                  {parseFediverseHtml(displayName)}
                   <span className="pl-1 text-gray-300">@{account.acct}</span>
                 </TruncatedDisplayName>
                 <span className="shrink-0">

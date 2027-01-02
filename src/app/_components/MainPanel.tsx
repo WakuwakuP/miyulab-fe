@@ -6,7 +6,6 @@ import { Dropzone } from 'app/_parts/Dropzone'
 import { Panel } from 'app/_parts/Panel'
 import { StatusRichTextarea } from 'app/_parts/StatusRichTextarea'
 import { UserInfo } from 'app/_parts/UserInfo'
-import parse from 'html-react-parser'
 import type { Entity } from 'megalodon'
 import { useCallback, useContext, useEffect, useState } from 'react'
 import { RiCloseCircleLine, RiPlayFill } from 'react-icons/ri'
@@ -15,6 +14,7 @@ import { replaceEmojis } from 'util/emojiReplacer'
 import { escapeHtml } from 'util/escapeHtml'
 import { GetClient } from 'util/GetClient'
 import { canPlay } from 'util/PlayerUtils'
+import { parseFediverseHtml } from 'util/parseFediverseHtml'
 import { AppsContext } from 'util/provider/AppsProvider'
 import { SetPlayerContext } from 'util/provider/PlayerProvider'
 import {
@@ -274,7 +274,9 @@ export const MainPanel = () => {
                     <div>
                       <div>
                         <span>
-                          {parse(getDisplayNameFormatted(replyTo.account))}
+                          {parseFediverseHtml(
+                            getDisplayNameFormatted(replyTo.account),
+                          )}
                         </span>
                       </div>
                     </div>
@@ -290,7 +292,9 @@ export const MainPanel = () => {
                     </button>
                   </div>
                 </div>
-                <div className="content p-2">{parse(contentFormatted())}</div>
+                <div className="content p-2">
+                  {parseFediverseHtml(contentFormatted())}
+                </div>
               </div>
             )}
           </div>
