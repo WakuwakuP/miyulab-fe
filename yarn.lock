@@ -5401,9 +5401,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"megalodon@npm:^10.3.1":
-  version: 10.3.1
-  resolution: "megalodon@npm:10.3.1"
+"megalodon@npm:^11.0.0":
+  version: 11.0.0
+  resolution: "megalodon@npm:11.0.0"
   dependencies:
     "@badgateway/oauth2-client": "npm:^2.4.2"
     "@types/ws": "npm:^8.18.1"
@@ -5415,7 +5415,7 @@ __metadata:
     object-assign-deep: "npm:^0.4.0"
     uuid: "npm:^11.1.0"
     ws: "npm:8.22.0"
-  checksum: 10c0/002263db5beb113f309946937c5a7cd1fd4f7799d39b8eed9ecc06a03e0a58201b4eede4d86a65d35f41bf62f4e08191ad3ba30a9cb9b3cbe323b19a8323ac3e
+  checksum: 10c0/ac6331fb0a56917d68293e45cdec0f9c41e62353d2361741241487ac7868bcb590a996ba06839049b7c03150922770aff778353a78292b725a2f5d86d18b9e41
   languageName: node
   linkType: hard
 
@@ -5531,7 +5531,7 @@ __metadata:
     jquery: "npm:^4.1.0"
     lint-staged: "npm:^17.7.1"
     lucide-react: "npm:^1.96.0"
-    megalodon: "npm:^10.3.1"
+    megalodon: "npm:^11.0.0"
     mfm-js: "npm:^0.29.0"
     misskey-js: "npm:^2026.12.1"
     next: "npm:^16.5.3"
